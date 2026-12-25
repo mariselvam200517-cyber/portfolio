@@ -1,0 +1,549 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+
+.header {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: 300;
+}
+
+
+
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+ nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s ease;
+    padding: 10px 15px;
+}
+
+
+
+nav .contact {
+    background-color: #555;
+    padding: 12px 55px;
+    border-radius: 30px;
+    box-shadow: 0 0 15px #aaa;
+}
+
+.title {
+    text-align: center;
+    font-size: 42px;
+    display: table;
+   margin-left: 600px;
+    border-bottom: 4px dashed white;
+    padding-bottom: 3px;
+}
+
+
+
+
+
+
+nav a:hover{
+color: #20d9c5;
+transform: translateY(-5px);
+box-shadow: 0px 8px 20px;
+
+}
+
+
+.menu-line{
+    height: 3px;
+    width: 20px;
+    background-color: rgb(241, 240, 248);
+    margin-bottom: 3px;
+}
+
+.menu{
+    cursor: pointer;
+   display: none;
+}
+
+
+
+.overall-project-div {
+    width: 90%;
+    min-height: 67vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 45px;
+}
+
+
+.project-clip-path {
+    width: 40%;
+    min-height: 50vh;
+    /* background-color: lightgreen; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.project-card {
+    width: 350px;
+    height: 300px;
+    background-image: url(./immg1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(122, 119, 119, 0.5);
+    border-radius: 20px;
+    box-shadow: 1px 2px 8px 5px gray;
+    /* transform: skewY(20deg); */
+    /* clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%); */
+    clip-path: path('M20,0 L330,51 Q350,51 350,71 L350,229 Q350,249 330,249 L20,300 Q0,300 0,280 L0,20 Q0,0 20,0 Z');
+    position: absolute;
+    
+    transition: 1s ease;
+}
+
+
+.project-card-2 {
+    width: 350px;
+    height: 300px;
+     background-color: rgba(40, 120, 210, 0.45);
+    border-radius: 20px;
+    box-shadow: 1px 2px 8px 5px gray;
+    /*transform: skewY(20deg); */
+     /*clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%); */
+    clip-path: path('M20,0 L330,51 Q350,51 350,71 L350,229 Q350,249 330,249 L20,300 Q0,300 0,280 L0,20 Q0,0 20,0 Z');
+    position: absolute;
+    left: 55px;
+    top: -5px;
+    transition: 1s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    display: block;
+    font-size: 1.5em;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+.project-content {
+    width: 60%;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    /* background-color: burlywood; */
+}
+
+h3 {
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+.project-clip-path:hover .project-card {
+    transform: translateY(149px);
+}
+
+.project-clip-path:hover .project-card-2 {
+    transform: translateY(-30px);
+}
+
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    margin-bottom: 20px;
+    margin-top: -21px;
+}
+
+ .bu{
+    background-color: grey;
+   
+    border-radius: 10px;
+    padding: 10px;
+    color: black;
+}
+
+#menu-toggle{
+    display: none;
+}
+
+.mobile-menu{
+    display: none;
+}
+
+
+
+
+
+
+
+      
+
+
+
+@media (min-width:320px) and (max-width:635px){
+
+     body{
+        overflow: scroll;
+    }
+
+    .header {
+        height: 80px;
+        padding: 0 25px;
+        overflow: visible;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    nav {
+        
+        display: ;flex
+       
+    }
+
+    
+    nav > a {
+        display: none;
+    }
+
+    
+    .menu {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        z-index: 1000;
+    }
+
+    .menu-line {
+        width: 28px;
+        height: 3px;
+        background-color: white;
+        margin: 0;
+        border-radius: 5px;
+    }
+
+    .contact{
+        background-color: #555;
+       
+    padding: 12px 55px;
+    border-radius: 30px;
+    }
+    .mobile-menu {
+          display: none;
+        position: absolute;
+        top: 45px;
+        background-color: #0a0a0a;
+        right: 0;
+        width: 180px;
+        padding: 10px;
+        z-index: 999;
+        border-radius: 8px;
+        
+    }
+
+    .mobile-menu a {
+        display: block;
+        color: white;
+        text-decoration: none;
+        padding: 12px 15px;
+        font-size: 17px;
+    }
+
+    .mobile-menu a:hover {
+        color: #20d9c5;
+    }
+
+    
+        #menu-toggle:checked ~ .mobile-menu {
+        display: block;
+    }
+
+   
+
+    .title {
+        margin: 20px auto;
+        font-size: 32px;
+    }
+
+
+   
+
+    .overall-project-div {
+        width: 100%;
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+
+        margin: 20px 0 60px;
+
+        padding: 0 20px;
+
+        gap: 20px;
+    }
+
+
+    
+
+    .project-clip-path {
+        width: 100%;
+        min-height: 330px;
+
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+
+        position: relative;
+    }
+
+
+    .project-card {
+        width: 280px;
+        height: 240px;
+
+        clip-path: path(
+            'M20,0 L260,40 Q280,40 280,60
+            L280,180 Q280,200 260,200
+            L20,240 Q0,240 0,220
+            L0,20 Q0,0 20,0 Z'
+        );
+    }
+
+
+    .project-card-2 {
+        width: 280px;
+        height: 240px;
+
+        left: 50%;
+        top: -5px;
+
+        transform: translateX(-50%);
+
+        clip-path: path(
+            'M20,0 L260,40 Q280,40 280,60
+            L280,180 Q280,200 260,200
+            L20,240 Q0,240 0,220
+            L0,20 Q0,0 20,0 Z'
+        );
+    }
+
+
+    .project-card-2 h1 {
+        font-size: 28px;
+    }
+
+
+  
+
+    .project-content {
+        width: 100%;
+
+        min-height: auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+
+        text-align: center;
+
+        font-size: 18px;
+
+        padding: 0 10px;
+    }
+
+
+    .project-content h3 {
+        font-size: 23px;
+        margin: 10px 0;
+    }
+
+
+    .project-content p {
+        font-size: 17px;
+
+        line-height: 1.5;
+
+        margin: 0 0 20px;
+    }
+
+
+    .bu {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+
+   
+
+    .project-clip-path:hover .project-card {
+        transform: translateY(100px);
+    }
+
+    .project-clip-path:hover .project-card-2 {
+        transform: translateX(-50%) translateY(-20px);
+    }
+
+
+}
+
+
+@media (min-width: 636px) and (max-width: 1024px) {
+
+    body {
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .header {
+        width: 100%;
+        height: 90px;
+        padding: 0 35px;
+        overflow: visible;
+    }
+
+    .logo {
+        font-size: 35px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    nav .contact {
+        padding: 10px 25px;
+    }
+
+    .title {
+        margin: 20px auto;
+        font-size: 38px;
+    }
+
+
+   
+
+    .overall-project-div {
+        width: 95%;
+        min-height: 500px;
+        margin: 20px auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        gap: 20px;
+    }
+
+    .project-clip-path {
+        width: 48%;
+        min-height: 400px;
+    }
+
+    .project-card {
+        width: 300px;
+        height: 260px;
+
+        clip-path: path(
+            'M20,0 L280,45 Q300,45 300,65
+            L300,195 Q300,215 280,215
+            L20,260 Q0,260 0,240
+            L0,20 Q0,0 20,0 Z'
+        );
+    }
+
+    .project-card-2 {
+        width: 300px;
+        height: 260px;
+        left: 35px;
+        top: -5px;
+
+        clip-path: path(
+            'M20,0 L280,45 Q300,45 300,65
+            L300,195 Q300,215 280,215
+            L20,260 Q0,260 0,240
+            L0,20 Q0,0 20,0 Z'
+        );
+    }
+
+    .project-content {
+        width: 48%;
+        min-height: 400px;
+        font-size: 18px;
+        padding: 20px;
+    }
+
+    .project-content h3 {
+        font-size: 24px;
+    }
+
+    .project-content p {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-top: 0;
+    }
+
+    .bu {
+        padding: 10px 15px;
+    }
+}

@@ -1,0 +1,529 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+
+.header {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 60px;
+}
+
+.logo {
+    font-size: 40px;
+    margin-right: 175px;
+    font-weight: 300;
+   
+   
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    background-color: black;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    white-space: nowrap;  
+    transition: 0.3s ease;
+    padding: 10px 15px;
+}
+
+nav a:hover {
+    color: #20d9c5;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255,255,255,0.2);
+}
+
+nav .contact {
+    background-color: #555;
+    padding: 12px 55px;
+    border-radius: 30px;
+    box-shadow: 0 0 15px #aaa;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.menu {
+    display: none;
+}
+
+.menu-line {
+    height: 3px;
+    width: 20px;
+    background-color: white;
+    margin-bottom: 3px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+
+
+.title {
+     text-align: center;
+    font-size: 22px;
+    display: table;
+   margin-left: 51px;
+    border-bottom: 4px dashed white;
+    padding-bottom: 3px;
+}
+
+.page6{
+    min-height: 100vh;
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 30px;
+    gap:80px;
+}
+
+.page6contentbox{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: center;
+    align-items: center;
+    gap:80px;
+    flex-wrap: wrap;
+}
+
+.con-box{
+    height:250px;
+    width:250px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 1s;
+}
+.con-box-in{
+    height:140px;
+    width:140px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:15px;
+}
+
+.img1{
+    height:40px;
+    width:40px;
+}
+.img2{
+    height:30px;
+    width:80px;
+}
+
+
+.con-box:hover{
+    transform: scale(1.1);
+}
+
+.con-box1{
+    background-image: linear-gradient(180deg, black, black, rgb(0, 124, 128));
+}
+
+.con-box-in1{
+    background-image: linear-gradient(180deg, black, black, rgb(0, 124, 128));
+}
+
+.con-box2{
+    
+     background-image: linear-gradient(180deg, black, black, rgb(218, 208, 79));
+}
+
+.con-box-in2{
+      background-image: linear-gradient(180deg, black, black, rgb(218, 208, 79));
+ 
+}
+
+
+
+.con-box3{
+    background-image: linear-gradient(180deg, black, black, rgb(245, 120, 48));
+}
+
+.con-box-in3{
+    background-image: linear-gradient(180deg, black, black, rgb(245, 120, 48));
+}
+
+
+
+.con-box4{
+    background-image: linear-gradient(180deg, black, black, rgb(40, 236, 105));
+
+}
+
+.con-box-in4{
+    background-image: linear-gradient(180deg, black, black, rgb(40, 236, 105));
+}
+
+
+
+.con-box5{
+    background-image: linear-gradient(180deg, black, black, purple);
+}
+
+.con-box-in5{
+       background-image: linear-gradient(180deg, black, black, purple);
+    
+}
+
+
+
+.con-box6{
+    background-image: linear-gradient(180deg, black, black, rgb(107, 48, 245));
+}
+
+.con-box-in6{
+    background-image: linear-gradient(180deg, black, black, rgb(107, 48, 245));
+}
+
+
+.con-box1:hover{
+    background-image: linear-gradient(180deg, black, rgb(0, 124, 128));
+}
+
+.con-box1:hover .con-box-in1{
+    background-image: linear-gradient(180deg, black, rgb(0, 124, 128));
+}
+
+.con-box2:hover{
+     background-image: linear-gradient(180deg, black, rgb(218, 208, 79));
+  
+}
+
+.con-box2:hover .con-box-in2{
+    background-image: linear-gradient(180deg, black, rgb(218, 208, 79));
+   
+}
+
+
+
+.con-box3:hover{
+    background-image: linear-gradient(180deg, black, rgb(245, 120, 48));
+}
+
+.con-box3:hover .con-box-in3{
+    background-image: linear-gradient(180deg, black, rgb(245, 120, 48));
+}
+
+/* ----------round-4------------ */
+
+.con-box4:hover{
+    background-image: linear-gradient(180deg, black, rgb(40, 236, 105));
+}
+
+.con-box4:hover .con-box-in4{
+    background-image: linear-gradient(180deg, black, rgb(40, 236, 105));
+}
+
+/* ----------round-5------------ */
+
+.con-box5:hover{
+      
+    background-image: linear-gradient(180deg, black, purple); 
+}
+
+.con-box5:hover .con-box-in5{
+      background-image: linear-gradient(180deg, black, purple);
+}
+
+/* ----------round-6------------ */
+
+.con-box6:hover{
+    background-image: linear-gradient(180deg, black, rgb(107, 48, 245));
+}
+
+.con-box6:hover .con-box-in6{
+    background-image: linear-gradient(180deg, black, rgb(107, 48, 245));
+}
+
+
+
+
+@media (max-width: 650px) {
+
+    body {
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+  
+
+    .header {
+        width: 100%;
+        height: 70px;
+        padding: 0 18px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logo {
+        font-size: 28px;
+        margin: 0;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 0;
+    }
+
+    nav > a {
+        display: none;
+    }
+
+
+  
+
+    #menu-toggle {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        cursor: pointer;
+        z-index: 1002;
+    }
+
+    .menu-line {
+        display: block;
+
+        width: 27px;
+        height: 3px;
+
+        background-color: white;
+
+        border-radius: 5px;
+    }
+
+
+  
+
+    .mobile-menu {
+        display: flex;
+        flex-direction: column;
+
+        position: fixed;
+
+        top: 70px;
+        right: -250px;
+
+        width: 230px;
+        min-height: calc(100vh - 70px);
+
+        padding: 25px 20px;
+
+        gap: 12px;
+
+        background: rgba(20, 20, 20, 0.98);
+
+        transition: right 0.4s ease;
+
+        z-index: 1001;
+    }
+
+    .mobile-menu a {
+        color: white;
+        text-decoration: none;
+
+        font-size: 18px;
+        padding: 12px;
+    }
+
+    #menu-toggle:checked ~ .mobile-menu {
+        right: 0;
+    }
+
+
+    
+
+    .page6 {
+        width: 100%;
+
+        min-height: auto;
+
+        padding: 25px 15px 50px;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 35px;
+
+        overflow: hidden;
+    }
+
+
+ 
+
+    .title {
+        font-size: 20px;
+
+        margin: 0 auto;
+
+        text-align: center;
+    }
+
+
+    .page6contentbox {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 30px;
+
+        margin: 0;
+        padding: 0;
+    }
+
+
+   
+
+    .con-box {
+        width: 180px;
+        height: 180px;
+
+        flex-shrink: 0;
+    }
+
+
+    .con-box-in {
+        width: 100px;
+        height: 100px;
+
+        gap: 10px;
+    }
+
+
+   
+
+    .img1 {
+        width: 30px;
+        height: 30px;
+    }
+
+    .img2 {
+        width: 60px;
+        height: auto;
+    }
+
+}
+
+
+@media (min-width: 651px) and (max-width: 1024px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+   
+    .header {
+        width: 100%;
+        height: 90px;
+        padding: 0 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 32px;
+        margin-right: 45px;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav > a {
+        display: block;
+        font-size: 15px;
+        padding: 8px 5px;
+    }
+
+    nav .contact {
+        padding: 10px 20px;
+        border-radius: 25px;
+    }
+
+  
+    #menu-toggle,
+    .menu,
+    .mobile-menu {
+        display: none;
+    }
+
+
+   
+    .page6 {
+        min-height: calc(100vh - 90px);
+        width: 100%;
+        padding: 30px 20px 50px;
+        gap: 50px;
+    }
+
+    .title {
+        font-size: 22px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+
+  
+    .page6contentbox {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 250px);
+        justify-content: center;
+        align-items: center;
+        gap: 50px 70px;
+    }
+
+    .con-box {
+        width: 250px;
+        height: 250px;
+    }
+
+    .con-box-in {
+        width: 140px;
+        height: 140px;
+    }
+}
